@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+crawl.lock
+status.tmp
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
